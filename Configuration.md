@@ -36,3 +36,4 @@ Some settings can be edited by the user through the CMS. These settings are defi
 * **image_width** - Width that images should be resized to. The aspect ratio of the original image is preserved
 * **gallery_image_width** - Width that gallery images should be resized to. The aspect ratio of the original image is preserved
 
+You can also add your own user-editable settings, and they will automatically show up in the CMS
