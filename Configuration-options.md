@@ -13,8 +13,7 @@ Each category in the CMS can have its own content type (and corresponding input 
 ```
 If you use an `underscore` in the field name, it becomes a `space` in the CMS. So `main_image` becomes `main image` in the interface.
 
-###
-Available field types:
+### Available field types:
 
 * text - normal input field
 * richtext - rich text editor
