@@ -1,1 +1,1 @@
-# Welcome to the vue-headless-cms
+# Table of Contents
