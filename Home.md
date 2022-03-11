@@ -1,1 +1,1 @@
-# Welcome to the vue-headless-cms wiki!
+# Welcome to the vue-headless-cms
