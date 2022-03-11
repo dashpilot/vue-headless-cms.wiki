@@ -42,6 +42,8 @@ You can also add your own user-editable settings, and they will automatically sh
 
 ## UI settings
 
+These settings can only be edited in `data.json`
+
 * **add_category** - Defines if the user is allowed to add new categories (Boolean)
 * **delete_category** - Defines if the user is allowed to delete categories (Boolean)
 * **image_title**: - Defines if gallery images can have a title (Boolean)
