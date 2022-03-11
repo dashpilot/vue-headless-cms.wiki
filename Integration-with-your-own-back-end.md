@@ -6,7 +6,7 @@ Vue Headless CMS has been designed to easily integrate with your own back-end, s
 
 ## Endpoints
 
-Vue Headless CMS posts to 3 endpoints, which can be configured in app-config.json:
+Vue Headless CMS sends POST/GET requests to 3 endpoints, which can be configured in app-config.json:
 
 ### save_url (POST)
 
