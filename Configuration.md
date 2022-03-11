@@ -1,8 +1,8 @@
 Vue Headless CMS is highly configurable, so you can easily tailor it to your particular needs. Most configuration options can be set by simply editing `public/data.json`.
 
-## Forms & fields
+## Content types
 
-Each category in the CMS can have its own content type (and corresponding input form). To create a new content type, create a new object under `fields` where each key is the name of the field, and the value is the field type, e.g.:
+Each category in the CMS can have its own content type (and corresponding input form). To create a new content type, create a new object under `content_types` where each _key_ is the name of the field, and the _value_ is the field type, e.g.:
 
 ```
 {
@@ -11,7 +11,7 @@ Each category in the CMS can have its own content type (and corresponding input 
 "main_image": "image"
 }
 ```
-If you use an `underscore` in the field name, it becomes a `space` in the CMS. So `main_image` becomes `main image` in the interface.
+If you use an `underscore` in the field name, it becomes a `space` in the CMS. So `main_image` in the example above becomes `main image` in the interface.
 
 ### Available field types
 
