@@ -1,6 +1,6 @@
 Vue Headless CMS has been designed to easily integrate with your own back-end, some ideas:
 
-* A custom Nodejs or PHP backend to save to disk
+* A custom Nodejs or PHP backend to save data.json and images to disk
 * The Github API to save directly to Github (I'm working on such an integration right now)
 * The S3 API to save directly to any S3-compatible storage
 
