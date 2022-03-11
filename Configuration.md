@@ -23,5 +23,7 @@ If you use an `underscore` in the field name, it becomes a `space` in the CMS. S
 
 ### Special fields
 
+Each post should at least have a `title`-field, and preferably a `body` as well, as these two fields are shown in the navbar
+
 If you define a `draft` field with a type of `switch` (`"draft": "switch"`), the post will be shown as a draft in the interface.
 
