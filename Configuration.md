@@ -39,3 +39,11 @@ Some settings can be edited by the user through the CMS. These settings are defi
 You can also add your own user-editable settings, and they will automatically show up in the CMS. For example:
 
 `"website_tagline": "Not Just Another Wordpress site"`
+
+## UI settings
+
+* **add_category** - Defines if the user is allowed to add new categories (Boolean)
+* **delete_category** - Defines if the user is allowed to delete categories (Boolean)
+* **image_title**: - Defines if gallery images can have a title (Boolean)
+* **saving_duration** - Defines for how long the saving-spinner should be shown after pressing "save". This can be useful if publishing your site involves Git integration and/or a build step. Set it to the average time a each build step takes. Default 2000 (ms)
+
