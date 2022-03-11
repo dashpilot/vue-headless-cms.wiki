@@ -27,7 +27,7 @@ Each post should at least have a `title`-field, and preferably a `body` as well,
 
 If you define a `draft` field with a type of `switch` (`"draft": "switch"`), the post will be shown as a draft in the interface.
 
-## User-editable settings
+## Settings
 
 Some settings can be edited by the user through the CMS. These settings are defined under `settings` in `data.json`. Currently these settings are:
 
