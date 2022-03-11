@@ -28,7 +28,7 @@ URL where the filename of an image that needs to be deleted is posted to
 
 This URL should return a json response of `ok=true` on success, and `ok=false` on error
 
-## image_preview_url (GET)
+### image_preview_url (GET)
 
 URL of the folder where images are stored. The filename of the image will be automatically appended to the GET request. If you're integrating with the Github API, it's best to use the raw Github URL, e.g.
 
