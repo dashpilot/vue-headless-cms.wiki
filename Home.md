@@ -1,3 +1,10 @@
 ## Welcome to the Vue Headless CMS wiki
 
-Navigate through the wiki by using the menu
+Vue Headless CMS is designed to be very flexible, you can:
+
+* create different input forms for different content types
+* add custom site-wide settings that users can change through the interface
+* easily integrate the CMS with your own backend to save data and images
+* work with your preferred front-end tech (React/Vue/Svelte SPA, Static Site Generators or server-side languages like Nodejs or PHP)
+
+Use the links in the navigation to read about all the configuration options.
