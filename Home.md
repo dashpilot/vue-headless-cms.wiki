@@ -1,5 +1,4 @@
-## Welcome to the Vue Headless CMS wiki
-
+## Documentation
 Vue Headless CMS is designed to be very flexible, you can:
 
 * create [different forms for different content types](Configure-content-types)
