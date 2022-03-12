@@ -6,4 +6,4 @@ Vue Headless CMS is designed to be very flexible, you can:
 * easily [integrate the CMS with your own backend](Integrating-with-your-own-back-end) to save data and images
 * work with your preferred front-end tech (React/Vue/Svelte SPA, Static Site Generators or server-side languages like Nodejs or PHP)
 
-Use the links in the navigation to read about all the configuration options.
+Note that although the CMS is already fully functional (and in use on some sites), some things might still change ahead of the initial release. I will update the docs if there are any breaking changes.
