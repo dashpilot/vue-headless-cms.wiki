@@ -15,7 +15,7 @@ Some settings come pre-configured with the CMS:
 
 ## UI settings
 
-These settings can only be edited in `data.json`
+Unlike the site-wide settings above, the UI settings can not be edited by the user. You can edit them directly in `data.json` > `ui_settings`.
 
 * **add_category** - Defines if the user is allowed to add new categories (Boolean)
 * **delete_category** - Defines if the user is allowed to delete categories (Boolean)
